@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:39:43+00:00",
+  "generated_at": "2026-12-01T23:47:23+00:00",
   "profile": {
     "login": "dsk-dev-ai",
     "name": "Darshan Kachare",
@@ -121,6 +121,7 @@
         "developer-tools",
         "local-first",
         "mermaid",
+        "mine-opensource",
         "no-dependency",
         "opencode",
         "python"
@@ -165,6 +166,7 @@
         "fastapi",
         "image-to-text",
         "machine-learning",
+        "mine-opensource",
         "ocr",
         "ocr-engine",
         "onnx",
@@ -209,7 +211,6 @@
       "forks": 0,
       "open_issues": 0,
       "topics": [
-        "ai",
         "bioinformatics",
         "biology",
         "biomedical",
@@ -223,6 +224,7 @@
         "llm",
         "machine-learning",
         "medicine",
+        "mine-opensource",
         "nextjs",
         "open-source",
         "protein",
@@ -271,6 +273,7 @@
         "blog-generator",
         "flask",
         "llm",
+        "mine-opensource",
         "ollama",
         "python"
       ],
@@ -310,6 +313,7 @@
         "llm",
         "machine-learning",
         "mcp",
+        "mine-opensource",
         "natural-language-processing",
         "open-source",
         "platform",
@@ -348,6 +352,7 @@
       "open_issues": 6,
       "topics": [
         "developer-tools",
+        "mine-opensource",
         "monorepo",
         "npm",
         "open-source",
@@ -397,7 +402,7 @@
         "autonomous-agents",
         "digital-goods",
         "google-gemini",
-        "hackathon",
+        "mine-opensource",
         "nextjs",
         "paypal",
         "paypal-ai-hackathon",
@@ -452,6 +457,7 @@
         "incident-management",
         "interactive-portfolio",
         "javascript",
+        "mine-opensource",
         "open-source",
         "portfolio-website",
         "serverless",
@@ -497,6 +503,7 @@
         "csv",
         "desktop-app",
         "excel",
+        "mine-opensource",
         "offline",
         "opensource",
         "privacy",
@@ -537,7 +544,9 @@
       "stars": 1,
       "forks": 0,
       "open_issues": 0,
-      "topics": [],
+      "topics": [
+        "mine-opensource"
+      ],
       "homepage": "",
       "url": "https://github.com/dsk-dev-ai/ghost-data-still-exists",
       "license": null,
@@ -567,7 +576,9 @@
       "stars": 1,
       "forks": 0,
       "open_issues": 0,
-      "topics": [],
+      "topics": [
+        "mine-opensource"
+      ],
       "homepage": "",
       "url": "https://github.com/dsk-dev-ai/meshery-designs",
       "license": "Apache-2.0",
@@ -605,6 +616,7 @@
       "topics": [
         "canvas",
         "distributed-systems",
+        "mine-opensource",
         "queueing-theory",
         "render",
         "simulation",
@@ -652,6 +664,7 @@
       "topics": [
         "architecture",
         "code-review",
+        "mine-opensource",
         "monorepo",
         "open-source",
         "security",
@@ -699,6 +712,7 @@
         "java",
         "learning",
         "machine-learning",
+        "mine-opensource",
         "open-source",
         "pattern-discovery",
         "programming",
@@ -751,6 +765,7 @@
         "mcp",
         "mcp-server",
         "mcp-tools",
+        "mine-opensource",
         "model-context-protocol",
         "router",
         "tool-registry",
@@ -797,6 +812,7 @@
         "flask",
         "fullstack",
         "login-system",
+        "mine-opensource",
         "python",
         "register-system",
         "security",
@@ -840,6 +856,7 @@
         "backend",
         "flask",
         "llm",
+        "mine-opensource",
         "ollama",
         "python",
         "resume-builder",
@@ -880,6 +897,7 @@
         "downloader",
         "gui",
         "media",
+        "mine-opensource",
         "pyside6",
         "python",
         "qt",
@@ -918,6 +936,7 @@
         "browser",
         "desktop-app",
         "electron",
+        "mine-opensource",
         "rust",
         "screen-recording",
         "tauri"
@@ -960,6 +979,7 @@
         "frontend",
         "jwt",
         "llm",
+        "mine-opensource",
         "python",
         "react"
       ],
@@ -998,6 +1018,7 @@
         "developer-tools",
         "devtools",
         "llm",
+        "mine-opensource",
         "nextjs",
         "ollama",
         "open-source",
@@ -1048,6 +1069,7 @@
         "git",
         "git-log",
         "github-actions",
+        "mine-opensource",
         "productivity",
         "terminal"
       ],
@@ -1094,6 +1116,7 @@
         "github-actions",
         "log",
         "logging",
+        "mine-opensource",
         "tail",
         "terminal"
       ],
@@ -1139,6 +1162,7 @@
         "devtools",
         "github-actions",
         "llm",
+        "mine-opensource",
         "productivity",
         "python"
       ],
@@ -1182,6 +1206,7 @@
         "developer-tools",
         "langchain",
         "local-llm",
+        "mine-opensource",
         "ollama",
         "vector-database"
       ],
@@ -1223,6 +1248,7 @@
         "hackathon",
         "langchain",
         "llm",
+        "mine-opensource",
         "nextjs",
         "python",
         "rag",
@@ -1262,6 +1288,7 @@
       "topics": [
         "api-monitoring",
         "developer-tools",
+        "mine-opensource",
         "nextjs",
         "resend",
         "sandbox"
@@ -1299,6 +1326,7 @@
         "android",
         "education",
         "expo",
+        "mine-opensource",
         "offline-first",
         "react-native"
       ],
@@ -1336,6 +1364,7 @@
         "content-generation",
         "fastapi",
         "gemini",
+        "mine-opensource",
         "open-source",
         "saas"
       ],
@@ -1375,6 +1404,7 @@
         "cli-tools",
         "fun",
         "github-actions",
+        "mine-opensource",
         "productivity",
         "rainbow",
         "terminal",
@@ -1417,6 +1447,7 @@
       "topics": [
         "developer-tools",
         "environment-variables",
+        "mine-opensource",
         "nodejs",
         "typescript",
         "validation",
