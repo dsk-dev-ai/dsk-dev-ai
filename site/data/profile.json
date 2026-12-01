@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:27:51+00:00",
+  "generated_at": "2026-12-01T04:39:43+00:00",
   "profile": {
     "login": "dsk-dev-ai",
     "name": "Darshan Kachare",
@@ -20,10 +20,6 @@
     "org_prs": 153,
     "own_prs": 219,
     "merged_by_month": [
-      {
-        "month": "2025-12",
-        "count": 0
-      },
       {
         "month": "2026-01",
         "count": 0
@@ -67,6 +63,10 @@
       {
         "month": "2026-11",
         "count": 57
+      },
+      {
+        "month": "2026-12",
+        "count": 0
       }
     ]
   },
