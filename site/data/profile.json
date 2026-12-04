@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:31:50+00:00",
+  "generated_at": "2026-12-04T11:01:47+00:00",
   "profile": {
     "login": "dsk-dev-ai",
     "name": "Darshan Kachare",
@@ -12,13 +12,13 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/259028460?v=4"
   },
   "stats": {
-    "merged_prs_total": 393,
-    "merged_repos_total": 30,
-    "public_prs": 187,
+    "merged_prs_total": 402,
+    "merged_repos_total": 29,
+    "public_prs": 186,
     "org_public_prs": 16,
-    "upstream_prs": 9,
+    "upstream_prs": 8,
     "org_prs": 153,
-    "own_prs": 231,
+    "own_prs": 241,
     "merged_by_month": [
       {
         "month": "2026-01",
@@ -30,7 +30,7 @@
       },
       {
         "month": "2026-03",
-        "count": 3
+        "count": 2
       },
       {
         "month": "2026-04",
@@ -66,7 +66,7 @@
       },
       {
         "month": "2026-12",
-        "count": 12
+        "count": 22
       }
     ]
   },
@@ -1615,15 +1615,6 @@
         "title": "Fix console timestamp data",
         "url": "https://github.com/mdn/content/pull/43474",
         "merged_at": "2026-03-18T10:10:56Z",
-        "author": "dsk-dev-ai",
-        "via": "author"
-      },
-      {
-        "repo": "firstcontributions/first-contributions",
-        "number": 113631,
-        "title": "Add dsk-dev-ai to Contributors list",
-        "url": "https://github.com/firstcontributions/first-contributions/pull/113631",
-        "merged_at": "2026-03-16T02:56:46Z",
         "author": "dsk-dev-ai",
         "via": "author"
       }
