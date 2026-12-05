@@ -25,9 +25,11 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 
 <!-- LIVE:START -->
 
-**Live status — auto-refreshed hourly by GitHub Actions** · last run `2026-12-05 02:24 UTC`
+**Live status — auto-refreshed hourly by GitHub Actions** · last run `2026-12-05 11:49 UTC`
 
-![Public_repos](https://img.shields.io/badge/Public_repos-39-34d399?style=for-the-badge) ![Total_stars](https://img.shields.io/badge/Total_stars-34-6c8cff?style=for-the-badge) ![Followers](https://img.shields.io/badge/Followers-10-0ea5e9?style=for-the-badge) ![Forks](https://img.shields.io/badge/Forks-1-f97316?style=for-the-badge)
+![Public_repos](https://img.shields.io/badge/Public_repos-44-34d399?style=for-the-badge) ![Total_stars](https://img.shields.io/badge/Total_stars-38-6c8cff?style=for-the-badge) ![Followers](https://img.shields.io/badge/Followers-10-0ea5e9?style=for-the-badge) ![Forks](https://img.shields.io/badge/Forks-1-f97316?style=for-the-badge)
+
+![Stars_7d](https://img.shields.io/badge/Stars_7d-%2B4-6c8cff?style=for-the-badge)
 
 **Recently pushed**
 
@@ -35,20 +37,20 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 | --- | --- | --- | --- | --- |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233178c6' title='TypeScript'> | [dsk-packages](https://github.com/dsk-dev-ai/dsk-packages) | 1 | `TypeScript` | fix: security overrides + dependency updates |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [stalecheck](https://github.com/dsk-dev-ai/stalecheck) | 0 | `Python` | docs: add 18s demo video and link from README |
+| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%238b949e' title='Dart'> | [aegis](https://github.com/dsk-dev-ai/aegis) | 0 | `Dart` | docs: specify prekey directory design (#16) |
+| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [question-bank-builder](https://github.com/dsk-dev-ai/question-bank-builder) | 1 | `Python` | Release v1.0.0 |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233178c6' title='TypeScript'> | [paypilot-ai](https://github.com/dsk-dev-ai/paypilot-ai) | 1 | `TypeScript` | docs: make README discoverable with badges, screenshots, an… |
-| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233178c6' title='TypeScript'> | [sandbox-bridge](https://github.com/dsk-dev-ai/sandbox-bridge) | 0 | `TypeScript` | Clarify the product problem, audience, and live proof |
-| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%23f1e05a' title='JavaScript'> | [bugdrop-portfolio](https://github.com/dsk-dev-ai/bugdrop-portfolio) | 1 | `JavaScript` | fix: align submission with Amplify-only deployment |
 
-**Highlights** · curated · GitHub pinned
+**Highlights** · curated
 
 |  | Repo | Stars | Language | What it is |
 | --- | --- | --- | --- | --- |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233178c6' title='TypeScript'> | [mcp-nexus](https://github.com/dsk-dev-ai/mcp-nexus) | 1 | `TypeScript` | The intelligent routing & discovery layer for MCP tools. One umbrella endpoint in front of hund… |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [textrieve](https://github.com/dsk-dev-ai/textrieve) | 2 | `Python` | Free, private image-to-text (OCR). Web UI, REST API & CLI in one repo — FastAPI + RapidOCR (ONN… |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [repoarch](https://github.com/dsk-dev-ai/repoarch) | 5 | `Python` | Turn any codebase into beautiful architecture diagrams — one command, no AI, no server, runs on… |
+| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [erasureproof](https://github.com/dsk-dev-ai/erasureproof) | 1 | `Python` | Open-source proof-of-erasure platform: find every copy of personal data, remediate safely, veri… |
+| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [ai-model-router](https://github.com/dsk-dev-ai/ai-model-router) | 1 | `Python` | OpenAI-compatible LLM gateway: route to the best/cheapest/fastest model, automatic fallback on… |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233178c6' title='TypeScript'> | [dsk-packages](https://github.com/dsk-dev-ai/dsk-packages) | 1 | `TypeScript` | A collection of high-quality TypeScript packages, developer utilities, and open-source tools. |
-| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [GenomeAI](https://github.com/dsk-dev-ai/GenomeAI) | 2 | `Python` | Open-source AI platform for genomics & bioinformatics — 18 free public genome research tools |
-| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [devos-ai](https://github.com/dsk-dev-ai/devos-ai) | 1 | `Python` | CLI-based AI tool for analyzing and understanding codebases using LLMs |
 
 **Most starred**
 
@@ -73,22 +75,22 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 **Growth**
 
 ```
-Stars         34  ▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▃▃▃▄▄▅▅▅▅▅▆▆██▅▆▆▆▆▆▆▆▆▆▆▆▆▆▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  · +0 / 7d · -5 / 30d
+Stars         38  ▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▃▃▃▄▄▅▅▅▅▅▆▆██▅▆▆▆▆▆▆▆▆▆▆▆▆▆▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▇  · +4 / 7d · -1 / 30d
 Followers     10  ▁▁▁▁▁▁▁▃▃▃▃▃▃▃▃▃▃▃▃▃▃▆▆▆▆▃▃▃▆▆▆████████▆████████████████████  · +0 / 7d · +1 / 30d
-Repos         39  ▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▃▃▃▄▄▅▅▅▅▅▅▆▆▆▇▆▆▆▅▆▆▆███████▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇  · +0 / 7d · +0 / 30d
-Stars/30d      1  ▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁  · best day 1 · 1 new star
+Repos         44  ▁▁▁▁▁▁▁▁▁▁▁▁▂▃▃▃▃▃▃▃▄▄▄▄▅▅▅▅▅▅▅▅▅▅▅▅▅▇▇▇▇▇▇▇▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅█  · +5 / 7d · +5 / 30d
+Stars/30d      3  █▁▁▁▁▁▁▁▁▁▁▅▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁  · best day 2 · 3 new stars
 ```
 
 **Merged pull requests**
 
 | Pull request | Title | Merged |
 | --- | --- | --- |
+| [dsk-dev-ai/question-bank-builder#3](https://github.com/dsk-dev-ai/question-bank-builder/pull/3) | Add Windows Inno Setup installer | `27d ago` |
+| [dsk-dev-ai/question-bank-builder#2](https://github.com/dsk-dev-ai/question-bank-builder/pull/2) | Add Debian package build | `27d ago` |
+| [dsk-dev-ai/question-bank-builder#1](https://github.com/dsk-dev-ai/question-bank-builder/pull/1) | Add PDFium fallback and one-folder builds | `27d ago` |
 | [dsk-dev-ai/bugdrop-portfolio#8](https://github.com/dsk-dev-ai/bugdrop-portfolio/pull/8) | release: v1.5.0 — cabinet export and reset | `1mo ago` |
 | [dsk-dev-ai/bugdrop-portfolio#7](https://github.com/dsk-dev-ai/bugdrop-portfolio/pull/7) | release: v1.4.0 — unlocked superpower profile | `1mo ago` |
 | [dsk-dev-ai/bugdrop-portfolio#6](https://github.com/dsk-dev-ai/bugdrop-portfolio/pull/6) | docs: v1.3.1 — submission screenshots | `1mo ago` |
-| [dsk-dev-ai/bugdrop-portfolio#5](https://github.com/dsk-dev-ai/bugdrop-portfolio/pull/5) | release: v1.3.0 — AWS architecture on the live site | `1mo ago` |
-| [dsk-dev-ai/bugdrop-portfolio#4](https://github.com/dsk-dev-ai/bugdrop-portfolio/pull/4) | release: v1.2.0 — capsule cabinet and shareable deep links | `1mo ago` |
-| [dsk-dev-ai/bugdrop-portfolio#3](https://github.com/dsk-dev-ai/bugdrop-portfolio/pull/3) | release: v1.1.0 — deploy readiness polish | `1mo ago` |
 
 **Latest public activity**
 
@@ -96,17 +98,18 @@ Stars/30d      1  ▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁�
 `24d ago` - pushed `main` to [dsk-dev-ai/stalecheck](https://github.com/dsk-dev-ai/stalecheck)
 `24d ago` - created branch [dsk-dev-ai/stalecheck](https://github.com/dsk-dev-ai/stalecheck) - "main"
 `25d ago` - pushed `main` to [dsk-dev-ai/paypilot-ai](https://github.com/dsk-dev-ai/paypilot-ai)
-`25d ago` - pushed `chore/refresh-paypilot-ai-ui` to [dsk-dev-ai/paypilot-ai](https://github.com/dsk-dev-ai/paypilot-ai)
-`27d ago` - pushed `main` to [dsk-dev-ai/sandbox-bridge](https://github.com/dsk-dev-ai/sandbox-bridge)
-`29d ago` - created branch [dsk-dev-ai/sandbox-bridge](https://github.com/dsk-dev-ai/sandbox-bridge) - "main"
-`2mo ago` - made public [dsk-dev-ai/mcp-nexus](https://github.com/dsk-dev-ai/mcp-nexus)
+`26d ago` - pushed `chore/refresh-paypilot-ai-ui` to [dsk-dev-ai/paypilot-ai](https://github.com/dsk-dev-ai/paypilot-ai)
+`28d ago` - pushed `main` to [dsk-dev-ai/sandbox-bridge](https://github.com/dsk-dev-ai/sandbox-bridge)
+`28d ago` - made public [dsk-dev-ai/question-bank-builder](https://github.com/dsk-dev-ai/question-bank-builder)
+`1mo ago` - made public [dsk-dev-ai/erasureproof](https://github.com/dsk-dev-ai/erasureproof)
 
 **Language mix**
 
 ```
 Python             63%  ███████████████
-TypeScript         27%  ██████
-Rust                7%  ██
+TypeScript         26%  ██████
+Rust                6%  █
+Dart                3%  █
 JavaScript          3%  █
 ```
 
