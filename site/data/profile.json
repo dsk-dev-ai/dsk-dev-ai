@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:46:40+00:00",
+  "generated_at": "2026-12-06T20:25:55+00:00",
   "profile": {
     "login": "dsk-dev-ai",
     "name": "Darshan Kachare",
@@ -12,13 +12,13 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/259028460?v=4"
   },
   "stats": {
-    "merged_prs_total": 406,
+    "merged_prs_total": 413,
     "merged_repos_total": 30,
     "public_prs": 191,
     "org_public_prs": 16,
     "upstream_prs": 6,
     "org_prs": 153,
-    "own_prs": 247,
+    "own_prs": 254,
     "merged_by_month": [
       {
         "month": "2026-01",
@@ -66,7 +66,7 @@
       },
       {
         "month": "2026-12",
-        "count": 28
+        "count": 35
       }
     ]
   },
