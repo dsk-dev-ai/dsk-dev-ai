@@ -25,7 +25,7 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 
 <!-- LIVE:START -->
 
-**Live status — auto-refreshed hourly by GitHub Actions** · last run `2026-12-08 14:16 UTC`
+**Live status — auto-refreshed hourly by GitHub Actions** · last run `2026-12-09 00:43 UTC`
 
 ![Public_repos](https://img.shields.io/badge/Public_repos-44-34d399?style=for-the-badge) ![Total_stars](https://img.shields.io/badge/Total_stars-38-6c8cff?style=for-the-badge) ![Followers](https://img.shields.io/badge/Followers-10-0ea5e9?style=for-the-badge) ![Forks](https://img.shields.io/badge/Forks-1-f97316?style=for-the-badge)
 
@@ -68,17 +68,17 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 | [repoarch](https://github.com/dsk-dev-ai/repoarch) | 86% | 6/7 | active 90d |
 | [textrieve](https://github.com/dsk-dev-ai/textrieve) | 100% | 7/7 | all green |
 | [GenomeAI](https://github.com/dsk-dev-ai/GenomeAI) | 100% | 7/7 | all green |
-| [ai-blog-writer](https://github.com/dsk-dev-ai/ai-blog-writer) | 86% | 6/7 | release |
-| [bookforge-ai](https://github.com/dsk-dev-ai/bookforge-ai) | 86% | 6/7 | release |
+| [ai-blog-writer](https://github.com/dsk-dev-ai/ai-blog-writer) | 71% | 5/7 | release, active 90d |
+| [bookforge-ai](https://github.com/dsk-dev-ai/bookforge-ai) | 71% | 5/7 | release, active 90d |
 | [dsk-packages](https://github.com/dsk-dev-ai/dsk-packages) | 100% | 7/7 | all green |
 
 **Growth**
 
 ```
-Stars         38  ▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▃▃▃▄▄▅▅▅▅▅▆▆██▅▆▆▆▆▆▆▆▆▆▆▆▆▆▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▇▇▇▇  · +4 / 7d · +1 / 30d
-Followers     10  ▁▁▁▁▁▁▁▃▃▃▃▃▃▃▃▃▃▃▃▃▃▆▆▆▆▃▃▃▆▆▆████████▆███████████████████████  · +0 / 7d · +0 / 30d
-Repos         44  ▁▁▁▁▁▁▁▁▁▁▁▁▂▃▃▃▃▃▃▃▄▄▄▄▅▅▅▅▅▅▅▅▅▅▅▅▅▇▇▇▇▇▇▇▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅████  · +5 / 7d · +6 / 30d
-Stars/30d      1  ▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁  · best day 1 · 1 new star
+Stars         38  ▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▃▃▃▄▄▅▅▅▅▅▆▆██▅▆▆▆▆▆▆▆▆▆▆▆▆▆▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▇▇▇▇▇  · +4 / 7d · +1 / 30d
+Followers     10  ▁▁▁▁▁▁▁▃▃▃▃▃▃▃▃▃▃▃▃▃▃▆▆▆▆▃▃▃▆▆▆████████▆████████████████████████  · +0 / 7d · +0 / 30d
+Repos         44  ▁▁▁▁▁▁▁▁▁▁▁▁▂▃▃▃▃▃▃▃▄▄▄▄▅▅▅▅▅▅▅▅▅▅▅▅▅▇▇▇▇▇▇▇▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅█████  · +5 / 7d · +7 / 30d
+Stars/30d      1  ▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁  · best day 1 · 1 new star
 ```
 
 **Merged pull requests**
@@ -94,9 +94,9 @@ Stars/30d      1  ▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁�
 
 **Latest public activity**
 
-`17d ago` - pushed `main` to [dsk-dev-ai/dsk-dev-ai](https://github.com/dsk-dev-ai/dsk-dev-ai)
-`27d ago` - pushed `main` to [dsk-dev-ai/stalecheck](https://github.com/dsk-dev-ai/stalecheck)
-`27d ago` - created branch [dsk-dev-ai/stalecheck](https://github.com/dsk-dev-ai/stalecheck) - "main"
+`18d ago` - pushed `main` to [dsk-dev-ai/dsk-dev-ai](https://github.com/dsk-dev-ai/dsk-dev-ai)
+`28d ago` - pushed `main` to [dsk-dev-ai/stalecheck](https://github.com/dsk-dev-ai/stalecheck)
+`28d ago` - created branch [dsk-dev-ai/stalecheck](https://github.com/dsk-dev-ai/stalecheck) - "main"
 `29d ago` - pushed `main` to [dsk-dev-ai/paypilot-ai](https://github.com/dsk-dev-ai/paypilot-ai)
 `29d ago` - pushed `chore/refresh-paypilot-ai-ui` to [dsk-dev-ai/paypilot-ai](https://github.com/dsk-dev-ai/paypilot-ai)
 `1mo ago` - made public [dsk-dev-ai/question-bank-builder](https://github.com/dsk-dev-ai/question-bank-builder)
