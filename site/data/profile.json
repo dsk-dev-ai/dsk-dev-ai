@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:38:17+00:00",
+  "generated_at": "2026-12-16T06:31:21+00:00",
   "profile": {
     "login": "dsk-dev-ai",
     "name": "Darshan Kachare",
@@ -1777,29 +1777,7 @@
     "artlab": "<div align=\"center\">\n\n# 🎨 artlab\n\n**ASCII art in your terminal.**\n\nBundled retro art, big block-letter text, rainbow colors, and animation.\nZero dependencies. Works in Python 3.8+.\n\n[![PyPI](https://img.shields.io/pypi/v/artlab?color=blue&logo=pypi&logoColor=white)](https://pypi.org/project/artlab/)\n[![Python](https://img.shields.io/badge/python-3.8%20%7C%203.9%20%7C%203.10%20%7C%203.11%20%7C%203.12-blue)](#)\n[![License](https://img.shields.io/badge/license-MIT-green)](#)\n[![Docker](https://img.shields.io/badge/docker-ghcr.io%2Fdsk--dev--ai%2Fartlab-blue?logo=docker)](https://github.com/dsk-dev-ai/artlab/pkgs/container/artlab)\n\n</div>\n\n---\n\n## Why artlab?\n\nBecause the terminal deserves a little personality.\n\n- **Bundled ASCII art** — robots, cats, dragons, unicorns, yoda, octopuses, hearts and more.\n- **Block-letter text** — print any word big, `figlet`-style, with zero dependencies.\n- **Rainbow & colors** — 256-color palettes, or dims down for your pipelines.\n- **Animation** — reveal art with a slick frame-by-frame intro.\n- **Zero dependencies** — pure Python stdlib. No install drama.\n\n## Install\n\n```bash\npip install artlab\n```\n\nOr run without installing:\n\n```bash\npipx run artlab --help\n```\n\nVia Docker:\n\n```bash\ndocker run --rm ghcr.io/dsk-dev-ai/artlab --help\n```\n\n## Usage\n\n```bash\n# Show a random piece\nartlab\n\n# Show a specific piece\nartlab robot\nartlab cat\nartlab dragon\n\n# List everything\nartlab -l\n\n# Print big block text\nartlab --text \"SHIP IT\"\nartlab -t \"artlab\" -c cyan\n\n# Force a palette\nartlab robot -c green\nartlab dragon -c magenta\n\n# Animate the reveal\nartlab unicorn -a\n\n# No color (for scripts / piping)\nartlab robot --no-color\n```\n\n### Options\n\n| Flag | Description |\n|------|-------------|\n| `-l, --list` | List all available pieces |\n| `-r, --random` | Show a random piece |\n| `-t, --text TEXT` | Render text as big block letters |\n| `-c, --color` | Palette: `rainbow`, `green`, `cyan`, `magenta`, `none` |\n| `-w, --width N` | Pad art to a fixed width |\n| `--no-center` | Don't center the art |\n| `-a, --animate` | Reveal the art with an animation |\n| `--no-color` | Disable color output |\n| `--version` | Print version |\n\n## Gallery\n\nRun `artlab` to see a random piece, or `artlab -l` to browse the full library.\nEverything is bundled — no API, no network, no nonsense.\n\n```\n   /\\_/\\\n  ( o.o )\n   > ^ <\n  /     \\\n  \\_____/  meow\n```\n\n## Tests\n\n```bash\npython -m pytest\n```\n\nTested on Python 3.8–3.12 via GitHub Actions.\n\n## Sponsor\n\nLike `artlab`? Keep the terminal artsy for free by [becoming a sponsor](https://github.com/sponsors/dsk-dev-ai) on GitHub 💜.\n\n---\n\n<div align=\"center\">\n\n**artlab** · because the terminal deserves art.\n\n</div>\n",
     "env-proof": "# env-proof\n\n> **Prove your environment before you run.**\n> Validate your app's environment against a typed contract — fail fast in local dev and CI, never leak secrets.\n\n**Status:** under active development — v1.0.0 coming soon. See [SPEC.md](SPEC.md) for the exact V1 specification.\n\n## Quickstart (preview)\n\n```ts\n// env.contract.ts\nexport default {\n  DATABASE_URL: { required: true, type: 'url' },\n  PORT:         { required: true, type: 'number', min: 1, max: 65535 },\n  NODE_ENV:     { required: true, type: 'enum', values: ['development', 'test', 'production'] },\n} as const;\n```\n\n```bash\nnpx env-proof   # ✓ pass → exit 0 · ✗ fail → every problem listed, exit 1\n```\n\n## What it is NOT\n\n- Not dotenv — it does not load `.env` files.\n- Not a config framework — one job only: verify the environment satisfies the contract.\n- No secret management, no coercion — values are checked exactly as provided.\n\n---\n\nMIT © 2026 dsk-dev-ai\n"
   },
-  "activity": [
-    {
-      "type": "PublicEvent",
-      "repo": "dsk-dev-ai/question-bank-builder",
-      "action": "made public",
-      "detail": "",
-      "created_at": "2026-11-06T13:47:10Z"
-    },
-    {
-      "type": "PublicEvent",
-      "repo": "dsk-dev-ai/erasureproof",
-      "action": "made public",
-      "detail": "",
-      "created_at": "2026-10-26T06:43:08Z"
-    },
-    {
-      "type": "PublicEvent",
-      "repo": "dsk-dev-ai/ai-model-router",
-      "action": "made public",
-      "detail": "",
-      "created_at": "2026-09-13T11:48:49Z"
-    }
-  ],
+  "activity": [],
   "contributions": {
     "upstream": [
       {
