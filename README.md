@@ -25,7 +25,7 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 
 <!-- LIVE:START -->
 
-**Live status — auto-refreshed hourly by GitHub Actions** · last run `2026-12-24 02:33 UTC`
+**Live status — auto-refreshed hourly by GitHub Actions** · last run `2026-12-24 10:12 UTC`
 
 ![Public_repos](https://img.shields.io/badge/Public_repos-45-34d399?style=for-the-badge) ![Total_stars](https://img.shields.io/badge/Total_stars-39-6c8cff?style=for-the-badge) ![Followers](https://img.shields.io/badge/Followers-10-0ea5e9?style=for-the-badge) ![Forks](https://img.shields.io/badge/Forks-1-f97316?style=for-the-badge)
 
@@ -65,7 +65,7 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 | --- | --- | --- | --- |
 | [repoarch](https://github.com/dsk-dev-ai/repoarch) | 86% | 6/7 | active 90d |
 | [bookforge-ai](https://github.com/dsk-dev-ai/bookforge-ai) | 71% | 5/7 | release, active 90d |
-| [textrieve](https://github.com/dsk-dev-ai/textrieve) | 100% | 7/7 | all green |
+| [textrieve](https://github.com/dsk-dev-ai/textrieve) | 86% | 6/7 | active 90d |
 | [GenomeAI](https://github.com/dsk-dev-ai/GenomeAI) | 86% | 6/7 | active 90d |
 | [ai-blog-writer](https://github.com/dsk-dev-ai/ai-blog-writer) | 71% | 5/7 | release, active 90d |
 | [dsk-packages](https://github.com/dsk-dev-ai/dsk-packages) | 100% | 7/7 | all green |
