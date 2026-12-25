@@ -25,7 +25,7 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 
 <!-- LIVE:START -->
 
-**Live status — auto-refreshed hourly by GitHub Actions** · last run `2026-12-25 10:21 UTC`
+**Live status — auto-refreshed hourly by GitHub Actions** · last run `2026-12-25 17:41 UTC`
 
 ![Public_repos](https://img.shields.io/badge/Public_repos-47-34d399?style=for-the-badge) ![Total_stars](https://img.shields.io/badge/Total_stars-39-6c8cff?style=for-the-badge) ![Followers](https://img.shields.io/badge/Followers-10-0ea5e9?style=for-the-badge) ![Forks](https://img.shields.io/badge/Forks-1-f97316?style=for-the-badge)
 
@@ -33,11 +33,11 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 
 |  | Repo | Stars | Language | Latest commit |
 | --- | --- | --- | --- | --- |
+| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [meshery-designs](https://github.com/dsk-dev-ai/meshery-designs) | 1 | `Python` | Install Kanvas workflow |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%2389e051' title='Shell'> | [quyndal](https://github.com/dsk-dev-ai/quyndal) | 0 | `Shell` | Initial commit: Quyndal vision, spec, component matrix, bui… |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233178c6' title='TypeScript'> | [dsk-packages](https://github.com/dsk-dev-ai/dsk-packages) | 1 | `TypeScript` | fix: security overrides + dependency updates |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [stalecheck](https://github.com/dsk-dev-ai/stalecheck) | 0 | `Python` | docs: add 18s demo video and link from README |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%238b949e' title='Dart'> | [aegis](https://github.com/dsk-dev-ai/aegis) | 0 | `Dart` | docs: specify prekey directory design (#16) |
-| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [question-bank-builder](https://github.com/dsk-dev-ai/question-bank-builder) | 1 | `Python` | Release v1.0.0 |
 
 **Highlights** · curated
 
@@ -68,7 +68,7 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 | [textrieve](https://github.com/dsk-dev-ai/textrieve) | 86% | 6/7 | active 90d |
 | [GenomeAI](https://github.com/dsk-dev-ai/GenomeAI) | 86% | 6/7 | active 90d |
 | [ai-blog-writer](https://github.com/dsk-dev-ai/ai-blog-writer) | 71% | 5/7 | release, active 90d |
-| [dsk-packages](https://github.com/dsk-dev-ai/dsk-packages) | 100% | 7/7 | all green |
+| [meshery-designs](https://github.com/dsk-dev-ai/meshery-designs) | 100% | 7/7 | all green |
 
 **Growth**
 
@@ -92,6 +92,7 @@ Stars/30d      0  ······························  
 
 **Latest public activity**
 
+`4h ago` - pushed `fix/appimage-update-metadata` to [dsk-dev-ai/AppFlowy](https://github.com/dsk-dev-ai/AppFlowy)
 `1mo ago` - made public [dsk-dev-ai/question-bank-builder](https://github.com/dsk-dev-ai/question-bank-builder)
 `2mo ago` - made public [dsk-dev-ai/erasureproof](https://github.com/dsk-dev-ai/erasureproof)
 `3mo ago` - made public [dsk-dev-ai/ai-model-router](https://github.com/dsk-dev-ai/ai-model-router)
