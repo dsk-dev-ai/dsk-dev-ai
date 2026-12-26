@@ -25,7 +25,7 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 
 <!-- LIVE:START -->
 
-**Live status — auto-refreshed hourly by GitHub Actions** · last run `2026-12-26 09:49 UTC`
+**Live status — auto-refreshed hourly by GitHub Actions** · last run `2026-12-26 16:18 UTC`
 
 ![Public_repos](https://img.shields.io/badge/Public_repos-48-34d399?style=for-the-badge) ![Total_stars](https://img.shields.io/badge/Total_stars-39-6c8cff?style=for-the-badge) ![Followers](https://img.shields.io/badge/Followers-10-0ea5e9?style=for-the-badge) ![Forks](https://img.shields.io/badge/Forks-1-f97316?style=for-the-badge)
 
@@ -33,11 +33,11 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 
 |  | Repo | Stars | Language | Latest commit |
 | --- | --- | --- | --- | --- |
+| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [erasureproof](https://github.com/dsk-dev-ai/erasureproof) | 1 | `Python` | docs: add SellMicroSaaS listing link |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%23f1e05a' title='JavaScript'> | [meridian-globe](https://github.com/dsk-dev-ai/meridian-globe) | 0 | `JavaScript` | docs: add Medium launch article draft |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [meshery-designs](https://github.com/dsk-dev-ai/meshery-designs) | 1 | `Python` | Install Kanvas workflow |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%2389e051' title='Shell'> | [quyndal](https://github.com/dsk-dev-ai/quyndal) | 0 | `Shell` | Initial commit: Quyndal vision, spec, component matrix, bui… |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233178c6' title='TypeScript'> | [dsk-packages](https://github.com/dsk-dev-ai/dsk-packages) | 1 | `TypeScript` | fix: security overrides + dependency updates |
-| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [stalecheck](https://github.com/dsk-dev-ai/stalecheck) | 0 | `Python` | docs: add 18s demo video and link from README |
 
 **Highlights** · curated
 
@@ -46,7 +46,7 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233178c6' title='TypeScript'> | [mcp-nexus](https://github.com/dsk-dev-ai/mcp-nexus) | 1 | `TypeScript` | The intelligent routing & discovery layer for MCP tools. One umbrella endpoint in front of hund… |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [textrieve](https://github.com/dsk-dev-ai/textrieve) | 2 | `Python` | Free, private image-to-text (OCR). Web UI, REST API & CLI in one repo — FastAPI + RapidOCR (ONN… |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [repoarch](https://github.com/dsk-dev-ai/repoarch) | 5 | `Python` | Turn any codebase into beautiful architecture diagrams — one command, no AI, no server, runs on… |
-| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [erasureproof](https://github.com/dsk-dev-ai/erasureproof) | 1 | `Python` | Open-source proof-of-erasure platform: find every copy of personal data, remediate safely, veri… |
+| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [erasureproof](https://github.com/dsk-dev-ai/erasureproof) | 1 | `Python` | Archived historical Apache-2.0 release (v1.1.2) of ErasureProof; not the current commercial sou… |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [ai-model-router](https://github.com/dsk-dev-ai/ai-model-router) | 1 | `Python` | OpenAI-compatible LLM gateway: route to the best/cheapest/fastest model, automatic fallback on… |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233178c6' title='TypeScript'> | [dsk-packages](https://github.com/dsk-dev-ai/dsk-packages) | 1 | `TypeScript` | A collection of high-quality TypeScript packages, developer utilities, and open-source tools. |
 
@@ -68,7 +68,7 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 | [textrieve](https://github.com/dsk-dev-ai/textrieve) | 86% | 6/7 | active 90d |
 | [GenomeAI](https://github.com/dsk-dev-ai/GenomeAI) | 86% | 6/7 | active 90d |
 | [ai-blog-writer](https://github.com/dsk-dev-ai/ai-blog-writer) | 71% | 5/7 | release, active 90d |
-| [meshery-designs](https://github.com/dsk-dev-ai/meshery-designs) | 100% | 7/7 | all green |
+| [erasureproof](https://github.com/dsk-dev-ai/erasureproof) | 100% | 7/7 | all green |
 
 **Growth**
 
@@ -92,11 +92,14 @@ Stars/30d      0  ······························  
 
 **Latest public activity**
 
-`4h ago` - released [dsk-dev-ai/meridian-globe](https://github.com/dsk-dev-ai/meridian-globe) - "v1.0.0"
-`20h ago` - pushed `fix/appimage-update-metadata` to [dsk-dev-ai/AppFlowy](https://github.com/dsk-dev-ai/AppFlowy)
+`6h ago` - pushed `main` to [dsk-dev-ai/erasureproof](https://github.com/dsk-dev-ai/erasureproof)
+`10h ago` - pushed `main` to [dsk-dev-ai/meridian-globe](https://github.com/dsk-dev-ai/meridian-globe)
+`10h ago` - released [dsk-dev-ai/meridian-globe](https://github.com/dsk-dev-ai/meridian-globe) - "v1.0.0"
+`1d ago` - pushed `fix/appimage-update-metadata` to [dsk-dev-ai/AppFlowy](https://github.com/dsk-dev-ai/AppFlowy)
+`1d ago` - pushed `feat/add-gateway-api-model` to [dsk-dev-ai/meshery](https://github.com/dsk-dev-ai/meshery)
+`1d ago` - created branch [dsk-dev-ai/AppFlowy](https://github.com/dsk-dev-ai/AppFlowy) - "fix/appimage-update-metadata"
 `1mo ago` - made public [dsk-dev-ai/question-bank-builder](https://github.com/dsk-dev-ai/question-bank-builder)
 `2mo ago` - made public [dsk-dev-ai/erasureproof](https://github.com/dsk-dev-ai/erasureproof)
-`3mo ago` - made public [dsk-dev-ai/ai-model-router](https://github.com/dsk-dev-ai/ai-model-router)
 
 **Language mix**
 
