@@ -25,19 +25,19 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 
 <!-- LIVE:START -->
 
-**Live status — auto-refreshed hourly by GitHub Actions** · last run `2026-12-27 07:07 UTC`
+**Live status — auto-refreshed hourly by GitHub Actions** · last run `2026-12-27 14:28 UTC`
 
-![Public_repos](https://img.shields.io/badge/Public_repos-48-34d399?style=for-the-badge) ![Total_stars](https://img.shields.io/badge/Total_stars-39-6c8cff?style=for-the-badge) ![Followers](https://img.shields.io/badge/Followers-10-0ea5e9?style=for-the-badge) ![Forks](https://img.shields.io/badge/Forks-1-f97316?style=for-the-badge)
+![Public_repos](https://img.shields.io/badge/Public_repos-50-34d399?style=for-the-badge) ![Total_stars](https://img.shields.io/badge/Total_stars-39-6c8cff?style=for-the-badge) ![Followers](https://img.shields.io/badge/Followers-10-0ea5e9?style=for-the-badge) ![Forks](https://img.shields.io/badge/Forks-1-f97316?style=for-the-badge)
 
 **Recently pushed**
 
 |  | Repo | Stars | Language | Latest commit |
 | --- | --- | --- | --- | --- |
-| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [erasureproof](https://github.com/dsk-dev-ai/erasureproof) | 1 | `Python` | docs: add SellMicroSaaS listing link |
-| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%23f1e05a' title='JavaScript'> | [meridian-globe](https://github.com/dsk-dev-ai/meridian-globe) | 0 | `JavaScript` | docs: add Medium launch article draft |
-| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [meshery-designs](https://github.com/dsk-dev-ai/meshery-designs) | 1 | `Python` | Install Kanvas workflow |
-| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%2389e051' title='Shell'> | [quyndal](https://github.com/dsk-dev-ai/quyndal) | 0 | `Shell` | Initial commit: Quyndal vision, spec, component matrix, bui… |
-| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233178c6' title='TypeScript'> | [dsk-packages](https://github.com/dsk-dev-ai/dsk-packages) | 1 | `TypeScript` | fix: security overrides + dependency updates |
+| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%2389e051' title='Shell'> | [quyndal](https://github.com/dsk-dev-ai/quyndal) | 0 | `Shell` | docs: add performance philosophy, vision proposals, benchma… |
+| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%238b949e' title=''> | [env-proof](https://github.com/dsk-dev-ai/env-proof) | 0 | `—` | Phase 0 close-out: mark checklist complete, resolve validat… |
+| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [textrieve](https://github.com/dsk-dev-ai/textrieve) | 2 | `Python` | style: apply ruff formatting |
+| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [repochat-ai](https://github.com/dsk-dev-ai/repochat-ai) | 1 | `Python` | Update architecture.md |
+| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [repoarch](https://github.com/dsk-dev-ai/repoarch) | 5 | `Python` | style: apply ruff formatting |
 
 **Highlights** · curated
 
@@ -63,19 +63,19 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 
 | Repo | Score | Signals | Missing |
 | --- | --- | --- | --- |
-| [repoarch](https://github.com/dsk-dev-ai/repoarch) | 86% | 6/7 | active 90d |
+| [repoarch](https://github.com/dsk-dev-ai/repoarch) | 100% | 7/7 | all green |
 | [bookforge-ai](https://github.com/dsk-dev-ai/bookforge-ai) | 71% | 5/7 | release, active 90d |
-| [textrieve](https://github.com/dsk-dev-ai/textrieve) | 86% | 6/7 | active 90d |
-| [GenomeAI](https://github.com/dsk-dev-ai/GenomeAI) | 86% | 6/7 | active 90d |
+| [textrieve](https://github.com/dsk-dev-ai/textrieve) | 100% | 7/7 | all green |
+| [GenomeAI](https://github.com/dsk-dev-ai/GenomeAI) | 100% | 7/7 | all green |
 | [ai-blog-writer](https://github.com/dsk-dev-ai/ai-blog-writer) | 71% | 5/7 | release, active 90d |
-| [erasureproof](https://github.com/dsk-dev-ai/erasureproof) | 100% | 7/7 | all green |
+| [repochat-ai](https://github.com/dsk-dev-ai/repochat-ai) | 71% | 5/7 | CI, release |
 
 **Growth**
 
 ```
 Stars         39  ▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▃▃▃▄▄▅▅▅▅▅▆▆██▅▆▆▆▆▆▆▆▆▆▆▆▆▆▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▇▇▇▇███████████████████  · +0 / 7d · +5 / 30d
 Followers     10  ▁▁▁▁▁▁▁▃▃▃▃▃▃▃▃▃▃▃▃▃▃▆▆▆▆▃▃▃▆▆▆████████▆██████████████████████████████████████████  · +0 / 7d · +0 / 30d
-Repos         48  ▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▄▄▄▄▄▄▄▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▆▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇███  · +3 / 7d · +9 / 30d
+Repos         50  ▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▄▄▃▄▄▄▅▅▅▅▅▅▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▇▇█  · +5 / 7d · +11 / 30d
 Stars/30d      0  ······························  · best day 0 · 0 new stars
 ```
 
@@ -92,14 +92,14 @@ Stars/30d      0  ······························  
 
 **Latest public activity**
 
-`21h ago` - pushed `main` to [dsk-dev-ai/erasureproof](https://github.com/dsk-dev-ai/erasureproof)
+`5h ago` - deleted branch [dsk-dev-ai/attendance-study-toolkit](https://github.com/dsk-dev-ai/attendance-study-toolkit) - "wip/local-snapshot-2026-12-27"
+`1d ago` - pushed `main` to [dsk-dev-ai/erasureproof](https://github.com/dsk-dev-ai/erasureproof)
 `1d ago` - pushed `main` to [dsk-dev-ai/meridian-globe](https://github.com/dsk-dev-ai/meridian-globe)
 `1d ago` - released [dsk-dev-ai/meridian-globe](https://github.com/dsk-dev-ai/meridian-globe) - "v1.0.0"
 `1d ago` - created branch [dsk-dev-ai/meridian-globe](https://github.com/dsk-dev-ai/meridian-globe) - "main"
-`1d ago` - pushed `fix/appimage-update-metadata` to [dsk-dev-ai/AppFlowy](https://github.com/dsk-dev-ai/AppFlowy)
-`1d ago` - pushed `feat/add-gateway-api-model` to [dsk-dev-ai/meshery](https://github.com/dsk-dev-ai/meshery)
-`1d ago` - created branch [dsk-dev-ai/AppFlowy](https://github.com/dsk-dev-ai/AppFlowy) - "fix/appimage-update-metadata"
-`1mo ago` - made public [dsk-dev-ai/question-bank-builder](https://github.com/dsk-dev-ai/question-bank-builder)
+`2d ago` - pushed `fix/appimage-update-metadata` to [dsk-dev-ai/AppFlowy](https://github.com/dsk-dev-ai/AppFlowy)
+`2d ago` - pushed `feat/add-gateway-api-model` to [dsk-dev-ai/meshery](https://github.com/dsk-dev-ai/meshery)
+`2d ago` - created branch [dsk-dev-ai/AppFlowy](https://github.com/dsk-dev-ai/AppFlowy) - "fix/appimage-update-metadata"
 
 **Language mix**
 
