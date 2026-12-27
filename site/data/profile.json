@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:29:14+00:00",
+  "generated_at": "2026-12-27T19:41:54+00:00",
   "profile": {
     "login": "dsk-dev-ai",
     "name": "Darshan Kachare",
@@ -1826,6 +1826,20 @@
     "ai-toolkit-saas": "# AI Toolkit SaaS\n\nAI-powered content generation platform using Google Gemini and FastAPI.\n\n## Features\n\n- Blog, tweet, and YouTube script generation via Gemini AI\n- Bearer-token authentication\n- Per-token daily rate limiting\n- Prompt-level response caching\n- CORS-protected frontend integration\n\n## Setup\n\n### Backend\n\n```bash\ncd backend\npip install -r requirements.txt\n\n# Copy and edit environment variables\ncp ../.env.example ../.env\n# Edit .env with your GEMINI_API_KEY and a secret API_TOKEN\n```\n\n### Frontend\n\n```bash\ncd frontend\nnpm install\nnpm start\n```\n\nThe React app runs on `http://localhost:3000` by default.\n\n## Running\n\n```bash\ncd backend\nuvicorn app.main:app --reload --port 8000\n```\n\n## API Usage\n\n### `POST /generate`\n\nRequires a valid Bearer token in the `Authorization` header.\n\n```bash\ncurl -X POST http://127.0.0.1:8000/generate \\\n  -H \"Authorization: Bearer YOUR_API_TOKEN\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"topic\": \"AI tools for students\"}'\n```\n\n**Response:**\n\n```json\n{\n  \"result\": \"...\",\n  \"source\": \"ai\"\n}\n```\n\n### `GET /health`\n\n```bash\ncurl http://127.0.0.1:8000/health\n```\n\n## License\n\nMIT\n"
   },
   "activity": [
+    {
+      "type": "DeleteEvent",
+      "repo": "dsk-dev-ai/ai-model-router",
+      "action": "deleted branch",
+      "detail": "wip/local-snapshot-2026-12-27",
+      "created_at": "2026-12-27T09:20:16Z"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "nextgenai-labs/uuid-generator-pro",
+      "action": "pushed `main` to",
+      "detail": "",
+      "created_at": "2026-12-27T09:19:05Z"
+    },
     {
       "type": "DeleteEvent",
       "repo": "dsk-dev-ai/attendance-study-toolkit",
