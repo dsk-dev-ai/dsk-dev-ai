@@ -25,19 +25,19 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 
 <!-- LIVE:START -->
 
-**Live status — auto-refreshed hourly by GitHub Actions** · last run `2026-12-28 06:14 UTC`
+**Live status — auto-refreshed hourly by GitHub Actions** · last run `2026-12-28 16:35 UTC`
 
-![Public_repos](https://img.shields.io/badge/Public_repos-49-34d399?style=for-the-badge) ![Total_stars](https://img.shields.io/badge/Total_stars-39-6c8cff?style=for-the-badge) ![Followers](https://img.shields.io/badge/Followers-10-0ea5e9?style=for-the-badge) ![Forks](https://img.shields.io/badge/Forks-1-f97316?style=for-the-badge)
+![Public_repos](https://img.shields.io/badge/Public_repos-51-34d399?style=for-the-badge) ![Total_stars](https://img.shields.io/badge/Total_stars-39-6c8cff?style=for-the-badge) ![Followers](https://img.shields.io/badge/Followers-10-0ea5e9?style=for-the-badge) ![Forks](https://img.shields.io/badge/Forks-1-f97316?style=for-the-badge)
 
 **Recently pushed**
 
 |  | Repo | Stars | Language | Latest commit |
 | --- | --- | --- | --- | --- |
+| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [shelfspace-library-service](https://github.com/dsk-dev-ai/shelfspace-library-service) | 0 | `Python` | Add runnable Week 1 demo walkthrough |
+| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [repoarch](https://github.com/dsk-dev-ai/repoarch) | 5 | `Python` | test: make new tests importable without installing package |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233178c6' title='TypeScript'> | [api-monitor-saas](https://github.com/dsk-dev-ai/api-monitor-saas) | 1 | `TypeScript` | fix(ci): reduce Render quota usage and skip suspended demo… |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233178c6' title='TypeScript'> | [sandbox-bridge](https://github.com/dsk-dev-ai/sandbox-bridge) | 0 | `TypeScript` | fix(ci): skip Render demo checks while service is suspended |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [GenomeAI](https://github.com/dsk-dev-ai/GenomeAI) | 2 | `Python` | fix(tests): treat httpx transport errors as transient |
-| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [repoarch](https://github.com/dsk-dev-ai/repoarch) | 5 | `Python` | fix(ci): pin Ubuntu 24.04 for Python 3.8 |
-| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [artlab](https://github.com/dsk-dev-ai/artlab) | 0 | `Python` | fix(ci): pin Ubuntu 24.04 for Python 3.8 |
 
 **Highlights** · curated
 
@@ -45,7 +45,7 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 | --- | --- | --- | --- | --- |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233178c6' title='TypeScript'> | [mcp-nexus](https://github.com/dsk-dev-ai/mcp-nexus) | 1 | `TypeScript` | The intelligent routing & discovery layer for MCP tools. One umbrella endpoint in front of hund… |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [textrieve](https://github.com/dsk-dev-ai/textrieve) | 2 | `Python` | Free, private image-to-text (OCR). Web UI, REST API & CLI in one repo — FastAPI + RapidOCR (ONN… |
-| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [repoarch](https://github.com/dsk-dev-ai/repoarch) | 5 | `Python` | Turn any codebase into beautiful architecture diagrams — one command, no AI, no server, runs on… |
+| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [repoarch](https://github.com/dsk-dev-ai/repoarch) | 5 | `Python` | Architecture diagrams for any codebase in one command — package-aware, 100% offline, no AI, no… |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [erasureproof](https://github.com/dsk-dev-ai/erasureproof) | 1 | `Python` | Archived historical Apache-2.0 release (v1.1.2) of ErasureProof; not the current commercial sou… |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [ai-model-router](https://github.com/dsk-dev-ai/ai-model-router) | 1 | `Python` | OpenAI-compatible LLM gateway: route to the best/cheapest/fastest model, automatic fallback on… |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233178c6' title='TypeScript'> | [dsk-packages](https://github.com/dsk-dev-ai/dsk-packages) | 1 | `TypeScript` | A collection of high-quality TypeScript packages, developer utilities, and open-source tools. |
@@ -54,7 +54,7 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 
 | Repo | Stars | Description |
 | --- | --- | --- |
-| [repoarch](https://github.com/dsk-dev-ai/repoarch) | 5 | Turn any codebase into beautiful architecture diagrams — one command, no AI, no server, r… |
+| [repoarch](https://dsk-dev-ai.github.io/repoarch/) | 5 | Architecture diagrams for any codebase in one command — package-aware, 100% offline, no A… |
 | [bookforge-ai](https://github.com/dsk-dev-ai/bookforge-ai) | 3 | AI-powered technical eBook production platform for researching, writing, reviewing, forma… |
 | [GenomeAI](https://genomeai.vercel.app) | 2 | Open-source AI platform for genomics & bioinformatics — 18 free public genome research to… |
 | [ai-blog-writer](https://github.com/dsk-dev-ai/ai-blog-writer) | 2 | AI Blog Generator using Flask + Ollama (100% FREE local LLM, no API costs) |
@@ -75,8 +75,8 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 ```
 Stars         39  ▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▃▃▃▄▄▅▅▅▅▅▆▆██▅▆▆▆▆▆▆▆▆▆▆▆▆▆▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▇▇▇▇████████████████████  · +0 / 7d · +5 / 30d
 Followers     10  ▁▁▁▁▁▁▁▃▃▃▃▃▃▃▃▃▃▃▃▃▃▆▆▆▆▃▃▃▆▆▆████████▆███████████████████████████████████████████  · +0 / 7d · +0 / 30d
-Repos         49  ▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▄▄▃▄▄▄▅▅▅▅▅▅▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▇▇██  · +4 / 7d · +10 / 30d
-Stars/30d      0  ······························  · best day 0 · 0 new stars
+Repos         51  ▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▄▄▃▄▄▄▅▅▅▅▅▅▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▇▇██  · +6 / 7d · +12 / 30d
+Stars/30d      1  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█  · best day 1 · 1 new star
 ```
 
 **Merged pull requests**
@@ -92,19 +92,19 @@ Stars/30d      0  ······························  
 
 **Latest public activity**
 
-`20h ago` - deleted branch [dsk-dev-ai/quyndal](https://github.com/dsk-dev-ai/quyndal) - "wip/local-snapshot-2026-12-27"
-`20h ago` - deleted branch [dsk-dev-ai/dsk-dev-ai](https://github.com/dsk-dev-ai/dsk-dev-ai) - "wip/local-snapshot-2026-12-27"
-`20h ago` - deleted branch [dsk-dev-ai/ai-model-router](https://github.com/dsk-dev-ai/ai-model-router) - "wip/local-snapshot-2026-12-27"
-`20h ago` - deleted branch [dsk-dev-ai/attendance-study-toolkit](https://github.com/dsk-dev-ai/attendance-study-toolkit) - "wip/local-snapshot-2026-12-27"
-`20h ago` - created branch [dsk-dev-ai/mediahub-downloader](https://github.com/dsk-dev-ai/mediahub-downloader) - "feat/mediahub-package-restructure"
-`20h ago` - created branch [dsk-dev-ai/sheetcraft](https://github.com/dsk-dev-ai/sheetcraft) - "add-formula-functions"
-`20h ago` - created branch [dsk-dev-ai/repochat-ai](https://github.com/dsk-dev-ai/repochat-ai) - "feature/viral-growth"
-`20h ago` - pushed `main` to [dsk-dev-ai/ctx](https://github.com/dsk-dev-ai/ctx)
+`3h ago` - created branch [dsk-dev-ai/shelfspace-library-service](https://github.com/dsk-dev-ai/shelfspace-library-service) - "main"
+`10h ago` - released [dsk-dev-ai/repoarch](https://github.com/dsk-dev-ai/repoarch) - "v1.1.0"
+`1d ago` - deleted branch [dsk-dev-ai/meshery](https://github.com/dsk-dev-ai/meshery) - "wip/local-snapshot-2026-12-27"
+`1d ago` - deleted branch [dsk-dev-ai/quyndal](https://github.com/dsk-dev-ai/quyndal) - "wip/local-snapshot-2026-12-27"
+`1d ago` - deleted branch [dsk-dev-ai/env-proof](https://github.com/dsk-dev-ai/env-proof) - "wip/local-snapshot-2026-12-27"
+`1d ago` - deleted branch [dsk-dev-ai/repoarch](https://github.com/dsk-dev-ai/repoarch) - "wip/local-snapshot-2026-12-27"
+`1d ago` - deleted branch [dsk-dev-ai/dsk-dev-ai](https://github.com/dsk-dev-ai/dsk-dev-ai) - "wip/local-snapshot-2026-12-27"
+`1d ago` - deleted branch [dsk-dev-ai/sheetcraft](https://github.com/dsk-dev-ai/sheetcraft) - "wip/local-snapshot-2026-12-27"
 
 **Language mix**
 
 ```
-Python             59%  ██████████████
+Python             61%  ███████████████
 TypeScript         24%  ██████
 JavaScript          5%  █
 Rust                5%  █
