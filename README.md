@@ -25,19 +25,19 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 
 <!-- LIVE:START -->
 
-**Live status — auto-refreshed hourly by GitHub Actions** · last run `2026-12-27 23:47 UTC`
+**Live status — auto-refreshed hourly by GitHub Actions** · last run `2026-12-28 06:14 UTC`
 
-![Public_repos](https://img.shields.io/badge/Public_repos-50-34d399?style=for-the-badge) ![Total_stars](https://img.shields.io/badge/Total_stars-39-6c8cff?style=for-the-badge) ![Followers](https://img.shields.io/badge/Followers-10-0ea5e9?style=for-the-badge) ![Forks](https://img.shields.io/badge/Forks-1-f97316?style=for-the-badge)
+![Public_repos](https://img.shields.io/badge/Public_repos-49-34d399?style=for-the-badge) ![Total_stars](https://img.shields.io/badge/Total_stars-39-6c8cff?style=for-the-badge) ![Followers](https://img.shields.io/badge/Followers-10-0ea5e9?style=for-the-badge) ![Forks](https://img.shields.io/badge/Forks-1-f97316?style=for-the-badge)
 
 **Recently pushed**
 
 |  | Repo | Stars | Language | Latest commit |
 | --- | --- | --- | --- | --- |
-| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%2389e051' title='Shell'> | [quyndal](https://github.com/dsk-dev-ai/quyndal) | 0 | `Shell` | docs: add performance philosophy, vision proposals, benchma… |
-| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%238b949e' title=''> | [env-proof](https://github.com/dsk-dev-ai/env-proof) | 0 | `—` | Phase 0 close-out: mark checklist complete, resolve validat… |
-| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [textrieve](https://github.com/dsk-dev-ai/textrieve) | 2 | `Python` | style: apply ruff formatting |
-| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [repochat-ai](https://github.com/dsk-dev-ai/repochat-ai) | 1 | `Python` | Update architecture.md |
-| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [repoarch](https://github.com/dsk-dev-ai/repoarch) | 5 | `Python` | style: apply ruff formatting |
+| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233178c6' title='TypeScript'> | [api-monitor-saas](https://github.com/dsk-dev-ai/api-monitor-saas) | 1 | `TypeScript` | fix(ci): reduce Render quota usage and skip suspended demo… |
+| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233178c6' title='TypeScript'> | [sandbox-bridge](https://github.com/dsk-dev-ai/sandbox-bridge) | 0 | `TypeScript` | fix(ci): skip Render demo checks while service is suspended |
+| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [GenomeAI](https://github.com/dsk-dev-ai/GenomeAI) | 2 | `Python` | fix(tests): treat httpx transport errors as transient |
+| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [repoarch](https://github.com/dsk-dev-ai/repoarch) | 5 | `Python` | fix(ci): pin Ubuntu 24.04 for Python 3.8 |
+| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [artlab](https://github.com/dsk-dev-ai/artlab) | 0 | `Python` | fix(ci): pin Ubuntu 24.04 for Python 3.8 |
 
 **Highlights** · curated
 
@@ -65,17 +65,17 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 | --- | --- | --- | --- |
 | [repoarch](https://github.com/dsk-dev-ai/repoarch) | 100% | 7/7 | all green |
 | [bookforge-ai](https://github.com/dsk-dev-ai/bookforge-ai) | 71% | 5/7 | release, active 90d |
-| [textrieve](https://github.com/dsk-dev-ai/textrieve) | 100% | 7/7 | all green |
 | [GenomeAI](https://github.com/dsk-dev-ai/GenomeAI) | 100% | 7/7 | all green |
+| [textrieve](https://github.com/dsk-dev-ai/textrieve) | 100% | 7/7 | all green |
 | [ai-blog-writer](https://github.com/dsk-dev-ai/ai-blog-writer) | 71% | 5/7 | release, active 90d |
-| [repochat-ai](https://github.com/dsk-dev-ai/repochat-ai) | 71% | 5/7 | CI, release |
+| [api-monitor-saas](https://github.com/dsk-dev-ai/api-monitor-saas) | 86% | 6/7 | tests |
 
 **Growth**
 
 ```
-Stars         39  ▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▃▃▃▄▄▅▅▅▅▅▆▆██▅▆▆▆▆▆▆▆▆▆▆▆▆▆▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▇▇▇▇███████████████████  · +0 / 7d · +5 / 30d
-Followers     10  ▁▁▁▁▁▁▁▃▃▃▃▃▃▃▃▃▃▃▃▃▃▆▆▆▆▃▃▃▆▆▆████████▆██████████████████████████████████████████  · +0 / 7d · +0 / 30d
-Repos         50  ▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▄▄▃▄▄▄▅▅▅▅▅▅▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▇▇█  · +5 / 7d · +11 / 30d
+Stars         39  ▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▃▃▃▄▄▅▅▅▅▅▆▆██▅▆▆▆▆▆▆▆▆▆▆▆▆▆▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▇▇▇▇████████████████████  · +0 / 7d · +5 / 30d
+Followers     10  ▁▁▁▁▁▁▁▃▃▃▃▃▃▃▃▃▃▃▃▃▃▆▆▆▆▃▃▃▆▆▆████████▆███████████████████████████████████████████  · +0 / 7d · +0 / 30d
+Repos         49  ▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▄▄▃▄▄▄▅▅▅▅▅▅▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▇▇██  · +4 / 7d · +10 / 30d
 Stars/30d      0  ······························  · best day 0 · 0 new stars
 ```
 
@@ -92,14 +92,14 @@ Stars/30d      0  ······························  
 
 **Latest public activity**
 
-`14h ago` - deleted branch [dsk-dev-ai/dsk-dev-ai](https://github.com/dsk-dev-ai/dsk-dev-ai) - "wip/local-snapshot-2026-12-27"
-`14h ago` - deleted branch [dsk-dev-ai/ai-model-router](https://github.com/dsk-dev-ai/ai-model-router) - "wip/local-snapshot-2026-12-27"
-`14h ago` - deleted branch [dsk-dev-ai/attendance-study-toolkit](https://github.com/dsk-dev-ai/attendance-study-toolkit) - "wip/local-snapshot-2026-12-27"
-`14h ago` - created branch [dsk-dev-ai/mediahub-downloader](https://github.com/dsk-dev-ai/mediahub-downloader) - "feat/mediahub-package-restructure"
-`14h ago` - created branch [dsk-dev-ai/sheetcraft](https://github.com/dsk-dev-ai/sheetcraft) - "add-formula-functions"
-`1d ago` - pushed `main` to [dsk-dev-ai/erasureproof](https://github.com/dsk-dev-ai/erasureproof)
-`1d ago` - pushed `main` to [dsk-dev-ai/meridian-globe](https://github.com/dsk-dev-ai/meridian-globe)
-`1d ago` - released [dsk-dev-ai/meridian-globe](https://github.com/dsk-dev-ai/meridian-globe) - "v1.0.0"
+`20h ago` - deleted branch [dsk-dev-ai/quyndal](https://github.com/dsk-dev-ai/quyndal) - "wip/local-snapshot-2026-12-27"
+`20h ago` - deleted branch [dsk-dev-ai/dsk-dev-ai](https://github.com/dsk-dev-ai/dsk-dev-ai) - "wip/local-snapshot-2026-12-27"
+`20h ago` - deleted branch [dsk-dev-ai/ai-model-router](https://github.com/dsk-dev-ai/ai-model-router) - "wip/local-snapshot-2026-12-27"
+`20h ago` - deleted branch [dsk-dev-ai/attendance-study-toolkit](https://github.com/dsk-dev-ai/attendance-study-toolkit) - "wip/local-snapshot-2026-12-27"
+`20h ago` - created branch [dsk-dev-ai/mediahub-downloader](https://github.com/dsk-dev-ai/mediahub-downloader) - "feat/mediahub-package-restructure"
+`20h ago` - created branch [dsk-dev-ai/sheetcraft](https://github.com/dsk-dev-ai/sheetcraft) - "add-formula-functions"
+`20h ago` - created branch [dsk-dev-ai/repochat-ai](https://github.com/dsk-dev-ai/repochat-ai) - "feature/viral-growth"
+`20h ago` - pushed `main` to [dsk-dev-ai/ctx](https://github.com/dsk-dev-ai/ctx)
 
 **Language mix**
 
