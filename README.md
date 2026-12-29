@@ -25,17 +25,17 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 
 <!-- LIVE:START -->
 
-**Live status — auto-refreshed hourly by GitHub Actions** · last run `2026-12-28 16:35 UTC`
+**Live status — auto-refreshed hourly by GitHub Actions** · last run `2026-12-29 01:04 UTC`
 
-![Public_repos](https://img.shields.io/badge/Public_repos-51-34d399?style=for-the-badge) ![Total_stars](https://img.shields.io/badge/Total_stars-39-6c8cff?style=for-the-badge) ![Followers](https://img.shields.io/badge/Followers-10-0ea5e9?style=for-the-badge) ![Forks](https://img.shields.io/badge/Forks-1-f97316?style=for-the-badge)
+![Public_repos](https://img.shields.io/badge/Public_repos-52-34d399?style=for-the-badge) ![Total_stars](https://img.shields.io/badge/Total_stars-39-6c8cff?style=for-the-badge) ![Followers](https://img.shields.io/badge/Followers-10-0ea5e9?style=for-the-badge) ![Forks](https://img.shields.io/badge/Forks-1-f97316?style=for-the-badge)
 
 **Recently pushed**
 
 |  | Repo | Stars | Language | Latest commit |
 | --- | --- | --- | --- | --- |
+| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233178c6' title='TypeScript'> | [api-monitor-saas](https://github.com/dsk-dev-ai/api-monitor-saas) | 1 | `TypeScript` | docs: point live deployment to new Render services |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [shelfspace-library-service](https://github.com/dsk-dev-ai/shelfspace-library-service) | 0 | `Python` | Add runnable Week 1 demo walkthrough |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [repoarch](https://github.com/dsk-dev-ai/repoarch) | 5 | `Python` | test: make new tests importable without installing package |
-| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233178c6' title='TypeScript'> | [api-monitor-saas](https://github.com/dsk-dev-ai/api-monitor-saas) | 1 | `TypeScript` | fix(ci): reduce Render quota usage and skip suspended demo… |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233178c6' title='TypeScript'> | [sandbox-bridge](https://github.com/dsk-dev-ai/sandbox-bridge) | 0 | `TypeScript` | fix(ci): skip Render demo checks while service is suspended |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [GenomeAI](https://github.com/dsk-dev-ai/GenomeAI) | 2 | `Python` | fix(tests): treat httpx transport errors as transient |
 
@@ -73,10 +73,10 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 **Growth**
 
 ```
-Stars         39  ▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▃▃▃▄▄▅▅▅▅▅▆▆██▅▆▆▆▆▆▆▆▆▆▆▆▆▆▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▇▇▇▇████████████████████  · +0 / 7d · +5 / 30d
-Followers     10  ▁▁▁▁▁▁▁▃▃▃▃▃▃▃▃▃▃▃▃▃▃▆▆▆▆▃▃▃▆▆▆████████▆███████████████████████████████████████████  · +0 / 7d · +0 / 30d
-Repos         51  ▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▄▄▃▄▄▄▅▅▅▅▅▅▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▇▇██  · +6 / 7d · +12 / 30d
-Stars/30d      1  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█  · best day 1 · 1 new star
+Stars         39  ▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▃▃▃▄▄▅▅▅▅▅▆▆██▅▆▆▆▆▆▆▆▆▆▆▆▆▆▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▇▇▇▇█████████████████████  · +0 / 7d · +5 / 30d
+Followers     10  ▁▁▁▁▁▁▁▃▃▃▃▃▃▃▃▃▃▃▃▃▃▆▆▆▆▃▃▃▆▆▆████████▆████████████████████████████████████████████  · +0 / 7d · +0 / 30d
+Repos         52  ▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▄▄▃▄▄▄▅▅▅▅▅▅▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▅▅▅▅▅▅▅▅▅▆▆▆▆▆▆▆▆▆▆▆▆▇▇██  · +7 / 7d · +13 / 30d
+Stars/30d      1  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁  · best day 1 · 1 new star
 ```
 
 **Merged pull requests**
@@ -92,14 +92,14 @@ Stars/30d      1  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁�
 
 **Latest public activity**
 
-`3h ago` - created branch [dsk-dev-ai/shelfspace-library-service](https://github.com/dsk-dev-ai/shelfspace-library-service) - "main"
-`10h ago` - released [dsk-dev-ai/repoarch](https://github.com/dsk-dev-ai/repoarch) - "v1.1.0"
+`12h ago` - created branch [dsk-dev-ai/shelfspace-library-service](https://github.com/dsk-dev-ai/shelfspace-library-service) - "main"
+`18h ago` - released [dsk-dev-ai/repoarch](https://github.com/dsk-dev-ai/repoarch) - "v1.1.0"
+`18h ago` - pushed `main` to [dsk-dev-ai/repoarch](https://github.com/dsk-dev-ai/repoarch)
 `1d ago` - deleted branch [dsk-dev-ai/meshery](https://github.com/dsk-dev-ai/meshery) - "wip/local-snapshot-2026-12-27"
 `1d ago` - deleted branch [dsk-dev-ai/quyndal](https://github.com/dsk-dev-ai/quyndal) - "wip/local-snapshot-2026-12-27"
 `1d ago` - deleted branch [dsk-dev-ai/env-proof](https://github.com/dsk-dev-ai/env-proof) - "wip/local-snapshot-2026-12-27"
 `1d ago` - deleted branch [dsk-dev-ai/repoarch](https://github.com/dsk-dev-ai/repoarch) - "wip/local-snapshot-2026-12-27"
-`1d ago` - deleted branch [dsk-dev-ai/dsk-dev-ai](https://github.com/dsk-dev-ai/dsk-dev-ai) - "wip/local-snapshot-2026-12-27"
-`1d ago` - deleted branch [dsk-dev-ai/sheetcraft](https://github.com/dsk-dev-ai/sheetcraft) - "wip/local-snapshot-2026-12-27"
+`1d ago` - deleted branch [dsk-dev-ai/mediahub-downloader](https://github.com/dsk-dev-ai/mediahub-downloader) - "wip/local-snapshot-2026-12-27"
 
 **Language mix**
 
