@@ -25,7 +25,7 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 
 <!-- LIVE:START -->
 
-**Live status — auto-refreshed hourly by GitHub Actions** · last run `2026-12-31 00:59 UTC`
+**Live status — auto-refreshed hourly by GitHub Actions** · last run `2026-12-31 07:55 UTC`
 
 ![Public_repos](https://img.shields.io/badge/Public_repos-53-34d399?style=for-the-badge) ![Total_stars](https://img.shields.io/badge/Total_stars-39-6c8cff?style=for-the-badge) ![Followers](https://img.shields.io/badge/Followers-10-0ea5e9?style=for-the-badge) ![Forks](https://img.shields.io/badge/Forks-1-f97316?style=for-the-badge)
 
@@ -33,11 +33,11 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 
 |  | Repo | Stars | Language | Latest commit |
 | --- | --- | --- | --- | --- |
+| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [ctx](https://github.com/dsk-dev-ai/ctx) | 1 | `Python` | Merge pull request #1 from dsk-dev-ai/experiment/blood-port |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [shelfspace-library-service](https://github.com/dsk-dev-ai/shelfspace-library-service) | 0 | `Python` | Add Week 2 API demo walkthrough |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233178c6' title='TypeScript'> | [api-monitor-saas](https://github.com/dsk-dev-ai/api-monitor-saas) | 1 | `TypeScript` | docs: point live deployment to new Render services |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [repoarch](https://github.com/dsk-dev-ai/repoarch) | 5 | `Python` | test: make new tests importable without installing package |
 | <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233178c6' title='TypeScript'> | [sandbox-bridge](https://github.com/dsk-dev-ai/sandbox-bridge) | 0 | `TypeScript` | fix(ci): skip Render demo checks while service is suspended |
-| <img width=14 src='https://img.shields.io/badge/%E2%80%8B-%E2%80%8B-%233776ab' title='Python'> | [GenomeAI](https://github.com/dsk-dev-ai/GenomeAI) | 2 | `Python` | fix(tests): treat httpx transport errors as transient |
 
 **Highlights** · curated
 
@@ -68,7 +68,7 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 | [GenomeAI](https://github.com/dsk-dev-ai/GenomeAI) | 100% | 7/7 | all green |
 | [textrieve](https://github.com/dsk-dev-ai/textrieve) | 100% | 7/7 | all green |
 | [ai-blog-writer](https://github.com/dsk-dev-ai/ai-blog-writer) | 71% | 5/7 | release, active 90d |
-| [api-monitor-saas](https://github.com/dsk-dev-ai/api-monitor-saas) | 86% | 6/7 | tests |
+| [ctx](https://github.com/dsk-dev-ai/ctx) | 100% | 7/7 | all green |
 
 **Growth**
 
@@ -83,23 +83,23 @@ Stars/30d      2  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁�
 
 | Pull request | Title | Merged |
 | --- | --- | --- |
+| [dsk-dev-ai/ctx#1](https://github.com/dsk-dev-ai/ctx/pull/1) | Add experimental Blood port of ctx CLI | `39m ago` |
 | [dsk-dev-ai/question-bank-builder#3](https://github.com/dsk-dev-ai/question-bank-builder/pull/3) | Add Windows Inno Setup installer | `1mo ago` |
 | [dsk-dev-ai/question-bank-builder#2](https://github.com/dsk-dev-ai/question-bank-builder/pull/2) | Add Debian package build | `1mo ago` |
 | [dsk-dev-ai/question-bank-builder#1](https://github.com/dsk-dev-ai/question-bank-builder/pull/1) | Add PDFium fallback and one-folder builds | `1mo ago` |
 | [dsk-dev-ai/bugdrop-portfolio#8](https://github.com/dsk-dev-ai/bugdrop-portfolio/pull/8) | release: v1.5.0 — cabinet export and reset | `1mo ago` |
 | [dsk-dev-ai/bugdrop-portfolio#7](https://github.com/dsk-dev-ai/bugdrop-portfolio/pull/7) | release: v1.4.0 — unlocked superpower profile | `1mo ago` |
-| [dsk-dev-ai/bugdrop-portfolio#6](https://github.com/dsk-dev-ai/bugdrop-portfolio/pull/6) | docs: v1.3.1 — submission screenshots | `1mo ago` |
 
 **Latest public activity**
 
-`16h ago` - pushed `main` to [dsk-dev-ai/shelfspace-library-service](https://github.com/dsk-dev-ai/shelfspace-library-service)
-`1d ago` - pushed `test/plexus-minimap` to [dsk-dev-ai/jaeger-ui](https://github.com/dsk-dev-ai/jaeger-ui)
+`39m ago` - merged a PR in [dsk-dev-ai/ctx](https://github.com/dsk-dev-ai/ctx) - "#1"
+`1h ago` - reviewed a PR in [dsk-dev-ai/ctx](https://github.com/dsk-dev-ai/ctx)
+`1h ago` - opened a PR in [dsk-dev-ai/ctx](https://github.com/dsk-dev-ai/ctx) - "#1"
+`23h ago` - pushed `main` to [dsk-dev-ai/shelfspace-library-service](https://github.com/dsk-dev-ai/shelfspace-library-service)
+`2d ago` - pushed `test/plexus-minimap` to [dsk-dev-ai/jaeger-ui](https://github.com/dsk-dev-ai/jaeger-ui)
 `2d ago` - created branch [dsk-dev-ai/shelfspace-library-service](https://github.com/dsk-dev-ai/shelfspace-library-service) - "main"
-`2d ago` - released [dsk-dev-ai/repoarch](https://github.com/dsk-dev-ai/repoarch) - "v1.1.0"
-`2d ago` - pushed `main` to [dsk-dev-ai/repoarch](https://github.com/dsk-dev-ai/repoarch)
-`2d ago` - pushed `main` to [dsk-dev-ai/sandbox-bridge](https://github.com/dsk-dev-ai/sandbox-bridge)
-`2d ago` - pushed `main` to [dsk-dev-ai/artlab](https://github.com/dsk-dev-ai/artlab)
-`2d ago` - pushed `main` to [dsk-dev-ai/ctx](https://github.com/dsk-dev-ai/ctx)
+`3d ago` - released [dsk-dev-ai/repoarch](https://github.com/dsk-dev-ai/repoarch) - "v1.1.0"
+`3d ago` - pushed `main` to [dsk-dev-ai/repoarch](https://github.com/dsk-dev-ai/repoarch)
 
 **Language mix**
 
