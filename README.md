@@ -25,7 +25,7 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 
 <!-- LIVE:START -->
 
-**Live status — auto-refreshed hourly by GitHub Actions** · last run `2026-12-31 22:38 UTC`
+**Live status — auto-refreshed hourly by GitHub Actions** · last run `2027-01-01 03:46 UTC`
 
 ![Public_repos](https://img.shields.io/badge/Public_repos-53-34d399?style=for-the-badge) ![Total_stars](https://img.shields.io/badge/Total_stars-39-6c8cff?style=for-the-badge) ![Followers](https://img.shields.io/badge/Followers-10-0ea5e9?style=for-the-badge) ![Forks](https://img.shields.io/badge/Forks-1-f97316?style=for-the-badge)
 
@@ -73,17 +73,17 @@ open-source tools with real outcomes, and I contribute to large codebases you al
 **Growth**
 
 ```
-Stars         39  ▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▃▃▃▄▄▅▅▅▅▅▆▆██▅▆▆▆▆▆▆▆▆▆▆▆▆▆▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▇▇▇▇███████████████████████  · +0 / 7d · +5 / 30d
-Followers     10  ▁▁▁▁▁▁▁▃▃▃▃▃▃▃▃▃▃▃▃▃▃▆▆▆▆▃▃▃▆▆▆████████▆██████████████████████████████████████████████  · +0 / 7d · +0 / 30d
-Repos         53  ▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▃▃▃▃▄▃▃▃▃▃▃▃▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▅▅▅▅▅▅▅▅▅▆▆▆▆▆▆▆▆▆▆▆▆▆▇▇███  · +8 / 7d · +14 / 30d
-Stars/30d      2  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁█▁  · best day 1 · 2 new stars
+Stars         39  ▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▃▃▃▄▄▅▅▅▅▅▆▆██▅▆▆▆▆▆▆▆▆▆▆▆▆▆▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▇▇▇▇████████████████████████  · +0 / 7d · +5 / 30d
+Followers     10  ▁▁▁▁▁▁▁▃▃▃▃▃▃▃▃▃▃▃▃▃▃▆▆▆▆▃▃▃▆▆▆████████▆███████████████████████████████████████████████  · +0 / 7d · +0 / 30d
+Repos         53  ▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▃▃▃▃▄▃▃▃▃▃▃▃▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▅▅▅▅▅▅▅▅▅▆▆▆▆▆▆▆▆▆▆▆▆▆▇▇████  · +6 / 7d · +14 / 30d
+Stars/30d      2  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁█▁▁  · best day 1 · 2 new stars
 ```
 
 **Merged pull requests**
 
 | Pull request | Title | Merged |
 | --- | --- | --- |
-| [dsk-dev-ai/ctx#1](https://github.com/dsk-dev-ai/ctx/pull/1) | Add experimental Blood port of ctx CLI | `15h ago` |
+| [dsk-dev-ai/ctx#1](https://github.com/dsk-dev-ai/ctx/pull/1) | Add experimental Blood port of ctx CLI | `20h ago` |
 | [dsk-dev-ai/question-bank-builder#3](https://github.com/dsk-dev-ai/question-bank-builder/pull/3) | Add Windows Inno Setup installer | `1mo ago` |
 | [dsk-dev-ai/question-bank-builder#2](https://github.com/dsk-dev-ai/question-bank-builder/pull/2) | Add Debian package build | `1mo ago` |
 | [dsk-dev-ai/question-bank-builder#1](https://github.com/dsk-dev-ai/question-bank-builder/pull/1) | Add PDFium fallback and one-folder builds | `1mo ago` |
@@ -92,9 +92,9 @@ Stars/30d      2  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁�
 
 **Latest public activity**
 
-`15h ago` - merged a PR in [dsk-dev-ai/ctx](https://github.com/dsk-dev-ai/ctx) - "#1"
-`16h ago` - reviewed a PR in [dsk-dev-ai/ctx](https://github.com/dsk-dev-ai/ctx)
-`16h ago` - opened a PR in [dsk-dev-ai/ctx](https://github.com/dsk-dev-ai/ctx) - "#1"
+`20h ago` - merged a PR in [dsk-dev-ai/ctx](https://github.com/dsk-dev-ai/ctx) - "#1"
+`21h ago` - reviewed a PR in [dsk-dev-ai/ctx](https://github.com/dsk-dev-ai/ctx)
+`21h ago` - opened a PR in [dsk-dev-ai/ctx](https://github.com/dsk-dev-ai/ctx) - "#1"
 `1d ago` - pushed `main` to [dsk-dev-ai/shelfspace-library-service](https://github.com/dsk-dev-ai/shelfspace-library-service)
 `2d ago` - pushed `test/plexus-minimap` to [dsk-dev-ai/jaeger-ui](https://github.com/dsk-dev-ai/jaeger-ui)
 `3d ago` - created branch [dsk-dev-ai/shelfspace-library-service](https://github.com/dsk-dev-ai/shelfspace-library-service) - "main"
